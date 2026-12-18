@@ -1,13 +1,13 @@
 # Marketplace Readiness Check
 
 **Is your brand ready to sell on Amazon, Blinkit, Zepto and Meesho?**
-Answer 14 quick questions (about 3 minutes) and get:
+Answer a few quick questions (about 3 minutes) and get:
 
 - a readiness score out of 100 for each platform
 - a to-do list in priority order, with the fixes that unblock the most platforms first
 - a plain-language "how to fix it" for every gap (GST, brand proof, GS1 barcodes, FSSAI, Legal Metrology labels, images, packaging, returns and more)
 
-👉 **Try it:** https://faihanshaikh16.github.io/marketplace-readiness-checker/
+👉 **Try it:** https://faihan.in/marketplace-readiness-checker/
 
 ![Results page showing a score per platform and a prioritised to-do list](screenshot.png)
 
@@ -40,4 +40,4 @@ This is general guidance based on publicly available seller information (Novembe
 
 ---
 
-Built by **YAE Digital**: ecommerce and quick-commerce growth for brands. Need help getting ready? Use the WhatsApp button on the results page.
+Built by **Faihan Shaikh**, e-commerce specialist. Need help getting ready? Use the WhatsApp button on the results page.
